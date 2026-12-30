@@ -19,6 +19,11 @@ A small but growing collection of miscellaneous tweaks for Foundry VTT.
 | **Always Display Text Labels** | Force map notes to always display text labels.                             |
 | **Use Image Aspect Ratio**     | Set map notes' dimensions to the same aspect ratio as their source images. |
 
+### ⭕ Tokens
+| Setting:                   | Explanation:                                         |
+| -------------------------- | ---------------------------------------------------- |
+| **Sync Names With Actors** | Change a token's name when its actor's name changes. |
+
 ## Progress & Feedback
 
 If you have any suggestions or feedback, please [create a new issue](https://github.com/patrickburk1988/burk-a-brac/issues/new) or contact the developer via Discord.

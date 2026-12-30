@@ -57,3 +57,5 @@ function useImageAspectRatio (mapNote) {
         }
     }
 }
+
+//HACK

@@ -126,3 +126,5 @@ function findFirstImageFromHtml (html) {
 function refresh() {
     ui.journal?.render();
 }
+
+//HACK

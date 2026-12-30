@@ -11,6 +11,8 @@
     "BaB.MapNotesAlwaysDisplayTextLabels":           "📍 Notas del mapa: Mostrar siempre etiquetas de texto",
     "BaB.MapNotesUseImageAspectRatio_Hint":          "Establecer las dimensiones de las notas del mapa con la misma relación de aspecto que sus imágenes de origen.",
     "BaB.MapNotesUseImageAspectRatio":               "📍 Notas del mapa: Usar la relación de aspecto de la imagen",
+    "BaB.TokensSyncNamesWithActors_Hint":            "Cambiar el nombre de un token cuando cambie el de su actor, a menos que el token tenga un nombre personalizado.",
+    "BaB.TokensSyncNamesWithActors":                 "⭕ Tokens: Sincronizar nombres con los actores",
     "BaB.UIDefaultCursor_Hint":                      "",
     "BaB.UIDefaultCursor":                           "🖥 UI: Default Cursor",
     "BaB.UIGrabCursor_Hint":                         "",

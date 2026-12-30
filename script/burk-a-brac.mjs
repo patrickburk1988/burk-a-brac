@@ -3,6 +3,7 @@
 
 import { registerJournalHooks, registerJournalSettings } from "./journal.mjs";
 import { registerMapNoteHooks, registerMapNoteSettings } from "./map-note.mjs";
+import { registerTokenHooks, registerTokenSettings     } from "./token.mjs";
 
 Hooks.once("init", function() {
     console.log("Burk-a-Brac | Module loading");
@@ -14,6 +15,7 @@ Hooks.once("init", function() {
 function registerHooks() {
     registerJournalHooks();
     registerMapNoteHooks();
+    registerTokenHooks();
 }
 
 function registerSettings() {
@@ -31,6 +33,7 @@ function registerSettings() {
     // });
     registerJournalSettings();
     registerMapNoteSettings();
+    registerTokenSettings();
     // game.settings.register("burk-a-brac", "UIDefaultCursor", {
     //     config: true,
     //     default: "", // Is this required?
@@ -72,3 +75,5 @@ function registerSettings() {
     //     type: String
     // });
 }
+
+//HACK
